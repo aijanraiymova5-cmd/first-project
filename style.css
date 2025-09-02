@@ -1,6 +1,13 @@
-.result{
+/* .result{
     width: 200px;
     height: 200px;
     background-color: blue;
     border-radius: 12px;
+} */
+
+.item{
+    width: 300px;
+    height: 350px;
+    border: 2px solid green;
+    border-radius: 15px;
 }
